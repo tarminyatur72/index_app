@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>App Index</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>App Index</h1>
+    <button type="button" id="theme-toggle" class="theme-pill" role="switch" aria-checked="false" aria-label="Dark mode">
+      <span class="theme-pill-label" aria-hidden="true">Light</span>
+      <span class="theme-pill-track" aria-hidden="true"><span class="theme-pill-knob"></span></span>
+      <span class="theme-pill-label" aria-hidden="true">Dark</span>
+    </button>
+  </header>
+
+  <main>
+    <section id="panel-apps" role="tabpanel" aria-labelledby="tab-apps" class="panel">
+      <ul class="grid" id="grid"></ul>
+    </section>
+
+    <section id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" class="panel panel-settings" hidden>
+      <h2 id="palette-label">Palette</h2>
+      <div id="palette-chips" class="palette-chips" role="radiogroup" aria-labelledby="palette-label"></div>
+      <p class="note">
+        Status comes from each app's health endpoint, checked on load and every 30 seconds.
+        It does not guarantee the app works end to end.
+      </p>
+      <p class="note" id="last-checked"></p>
+      <p class="note" id="version"></p>
+    </section>
+  </main>
+
+  <nav class="tabbar" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" id="tab-apps" aria-controls="panel-apps" aria-selected="true">Apps</button>
+    <button type="button" role="tab" id="tab-settings" aria-controls="panel-settings" aria-selected="false" tabindex="-1">Settings</button>
+  </nav>
+</body>
+</html>
