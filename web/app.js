@@ -2,7 +2,7 @@
   'use strict';
 
   const STORAGE_KEY = 'app-index-prefs';
-  const VERSION = '1.2.0';
+  const VERSION = '1.3.0';
   const DEFAULT_THEME = 'dark';
   const DEFAULT_PALETTE = 'glacier-nord';
   const POLL_MS = 30000;
@@ -14,6 +14,7 @@
     { id: 'crib-score', name: 'Crib Score', port: 82, health: '/health/crib-score', desc: 'Cribbage score tracking for two players.' },
     { id: 'mordor',     name: 'Mordor',     port: 83, health: '/health/mordor',     desc: 'Checklist for a Tolkien book collection.' },
     { id: 'factures',   name: 'Factures',   port: 84, health: '/health/factures',   desc: 'Shared bill splitting and payment history.' },
+    { id: 'motorcycle', name: 'Motorcycle', port: 85, health: '/health/motorcycle', desc: 'Sportbike research, shortlist and comparison.' },
   ];
 
   const STATUS_LABELS = {
@@ -187,6 +188,16 @@
       '<rect x="15" y="16" width="13" height="2.4" rx="1.2" fill="#8a929c"/>' +
       '<rect x="15" y="22" width="16" height="2.4" rx="1.2" fill="#8a929c"/>' +
       '<rect x="15" y="29" width="18" height="5" rx="2" class="ic-accent"/>',
+    motorcycle:
+      '<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">' +
+      '<circle cx="10" cy="34" r="6.5" stroke-width="2.6"/><circle cx="38" cy="34" r="6.5" stroke-width="2.6"/>' +
+      '<path d="M34 22 L38 34" stroke-width="2.2"/><path d="M10 34 L22 31" stroke-width="2"/></g>' +
+      '<circle cx="10" cy="34" r="1.8" fill="#fff"/><circle cx="38" cy="34" r="1.8" fill="#fff"/>' +
+      '<path d="M17 28 L30 28 L29 34 L19 34.5 Z" fill="#fff" opacity="0.55"/>' +
+      '<path d="M3 31 L9 29.5 L15 30" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>' +
+      '<path class="ic-accent" d="M4 22 C6 20.5 10 20.5 14 21 L18 22.5 L23 20 C25 17.5 27 17 30 17 L32 14 L35.5 12.5 L35.5 17 L41.5 24.5 C41.5 27 39.5 28.5 36.5 28.5 L31 27.5 C29 29.5 25 29.5 21 29.5 L14 27.5 C10 26.5 6 25 4 22 Z"/>' +
+      '<path d="M32.5 14.5 L35 13.5 L35 16.5 L33 16.5 Z" fill="#fff" opacity="0.6"/>' +
+      '<path d="M13 21.5 L18 22.5 L19 26 L13.5 25 Z" fill="#000" opacity="0.28"/>',
   };
 
   function makeIcon(id) {

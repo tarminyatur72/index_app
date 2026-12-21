@@ -1,9 +1,9 @@
 # App Index
 
-Launcher for Billard (81), Crib Score (82), Mordor (83) and Factures (84), served by nginx on port 80.
+Launcher for Billard (81), Crib Score (82), Mordor (83), Factures (84) and Motorcycle (85), served by nginx on port 80.
 
 - `web/` static dashboard (`index.html`, `style.css`, `app.js`)
-- `nginx/index.nginx.conf` port 80 server and the four `/health/<app>` proxies to `127.0.0.1:81-84/api/health`
+- `nginx/index.nginx.conf` port 80 server and the five `/health/<app>` proxies to `127.0.0.1:81-85/api/health`
 - `deploy/deploy.sh` deploys to `/usr/share/nginx/html/index` and `/etc/nginx/conf.d/index.conf`
 
 ## Deploy order

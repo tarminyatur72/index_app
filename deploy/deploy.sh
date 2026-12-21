@@ -128,7 +128,7 @@ body="$(curl -fsS --max-time 3 -H 'Host: example.invalid' http://127.0.0.1/)" ||
 grep -q '<title>App Index</title>' <<<"${body}" || rollback
 curl -fsS --max-time 5 http://127.0.0.1/health/factures >/dev/null || rollback
 
-for app in billard crib-score mordor factures; do
+for app in billard crib-score mordor factures motorcycle; do
   printf '%-11s %s\n' "${app}" "$(curl -sS --max-time 5 -o /dev/null -w '%{http_code}' "http://127.0.0.1/health/${app}" || echo fail)"
 done
 EOSSH
